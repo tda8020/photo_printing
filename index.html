@@ -826,6 +826,21 @@
       gap: 28px;
     }
 
+    .preview-privacy-note {
+      width: 100%;
+      max-width: 820px;
+      margin-top: 24px;
+      padding: 8px 12px;
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
     .sheet-wrapper {
       width: 100%;
       display: flex;
@@ -2745,6 +2760,14 @@
         </div>
 
         <div id="sheets-container" class="sheets-container"></div>
+
+        <!-- プライバシー・オフライン処理に関する注釈（印刷時は非表示） -->
+        <p class="preview-privacy-note no-print">
+          <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink: 0; color: #059669;">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+          </svg>
+          <span>※ 読み込んだ写真や入力した文字が外部サーバーやインターネット上に送信される仕組みは一切なく、すべてお使いのパソコン内のみで処理されるため、通信経路から情報が漏れることはありません。</span>
+        </p>
       </section>
       <!-- 右サイドバー：テキスト注記・角丸強調枠・方向矢印一覧＆編集パネル（普段は閉じている） -->
       <aside id="right-sidebar" class="right-sidebar is-closed no-print" aria-label="注記・強調枠・矢印一覧">
